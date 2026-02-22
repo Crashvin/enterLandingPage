@@ -1,0 +1,218 @@
+.business-results {
+  /* Ya tiene padding del sistema .section */
+}
+
+/* HEADER */
+
+.business-results__header {
+  text-align: center;
+  max-width: 900px;
+  margin: 0 auto var(--space-4xl);
+  
+  animation: fadeInUp 0.8s ease-out;
+}
+
+.business-results__title {
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: var(--font-bold);
+  color: var(--color-primary);
+  line-height: 1.2;
+  margin-bottom: var(--space-lg);
+}
+
+/* Highlight rojo */
+.business-results__title .highlight {
+  color: var(--color-fourty);
+  display: block;
+}
+
+.business-results__intro {
+  font-size: var(--text-lg);
+  line-height: 1.8;
+  color: var(--color-dark-blue);
+}
+
+.business-results__intro strong {
+  font-weight: var(--font-bold);
+  color: var(--color-fourty);
+}
+
+/* GRID DE CARDS */
+
+.business-results__grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-2xl);
+  
+  /* Animación escalonada de las cards */
+  animation: fadeInUp 0.8s ease-out 0.2s backwards;
+}
+
+/* RESULT CARD */
+
+.result-card {
+  background: var(--color-white);
+  border-radius: var(--border-radius-lg);
+  padding: var(--space-2xl);
+  
+  /* Borde sutil */
+  border: 1px solid rgba(26, 54, 78, 0.1);
+  
+  /* Sombra suave */
+  box-shadow: var(--shadow-sm);
+  
+  /* Transiciones */
+  transition: transform var(--transition-base),
+              box-shadow var(--transition-base),
+              border-color var(--transition-base);
+  
+  /* Flex para alinear contenido */
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+/* Hover effect */
+.result-card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-lg);
+  border-color: var(--color-secondary);
+}
+
+/* ICONO */
+
+.result-card__icon {
+  width: 64px;
+  height: 64px;
+  
+  /* Círculo de fondo */
+  background: linear-gradient(135deg, 
+    rgba(189, 8, 39, 0.8) 0%, 
+    rgba(26, 54, 78, 0.8) 100%
+  );
+  
+  border-radius: 50%;
+  
+  /* Centrar el SVG */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  
+  /* Color del icono */
+  color: var(--color-white);
+  
+  /* Animación en hover de la card */
+  transition: transform var(--transition-base),
+              background var(--transition-base);
+}
+
+.result-card:hover .result-card__icon {
+  transform: scale(1.1) rotate(5deg);
+  background: linear-gradient(135deg, 
+    rgba(189, 8, 39, 0.8) 0%, 
+    rgba(26, 54, 78, 0.8) 100%
+  );
+}
+
+/* TÍTULO */
+
+.result-card__title {
+  font-size: var(--text-xl);
+  font-weight: var(--font-bold);
+  color: var(--color-primary);
+  line-height: 1.3;
+  margin: 0;
+}
+
+/* DESCRIPCIÓN =================== */
+
+.result-card__description {
+  font-size: var(--text-base);
+  line-height: 1.7;
+  color: rgba(14, 26, 48, 0.8);
+  margin: 0;
+  
+  /* Permitir que la descripción crezca y empuje el contenido */
+  flex-grow: 1;
+}
+
+/* ANIMACIONES ESCALONADAS */
+
+/* Cada card aparece con un pequeño delay */
+.result-card:nth-child(1) {
+  animation: fadeInUp 0.6s ease-out 0.1s backwards;
+}
+
+.result-card:nth-child(2) {
+  animation: fadeInUp 0.6s ease-out 0.2s backwards;
+}
+
+.result-card:nth-child(3) {
+  animation: fadeInUp 0.6s ease-out 0.3s backwards;
+}
+
+.result-card:nth-child(4) {
+  animation: fadeInUp 0.6s ease-out 0.4s backwards;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 968px) {
+  .business-results__grid {
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: var(--space-xl);
+  }
+  
+  .result-card {
+    padding: var(--space-xl);
+  }
+  
+  .result-card__icon {
+    width: 56px;
+    height: 56px;
+  }
+  
+  .result-card__icon svg {
+    width: 40px;
+    height: 40px;
+  }
+}
+
+@media (max-width: 640px) {
+  .business-results__header {
+    text-align: left;
+    margin-bottom: var(--space-3xl);
+  }
+  
+  .business-results__title {
+    font-size: 1.75rem;
+  }
+  
+  .business-results__title .highlight {
+    display: inline; /* En mobile, mantener en línea */
+  }
+  
+  .business-results__intro {
+    font-size: var(--text-base);
+  }
+  
+  .business-results__grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-lg);
+  }
+  
+  .result-card {
+    padding: var(--space-lg);
+  }
+}

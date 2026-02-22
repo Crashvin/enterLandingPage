@@ -1,0 +1,62 @@
+/* Importar Work Sans (para logo/headings) */
+@import url('https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600;700&display=swap');
+
+body {
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  font-weight: var(--font-regular);
+  color: var(--color-dark-blue);
+  line-height: 1.6;
+}
+
+/* Headings con Work Sans */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-logo);
+  font-weight: var(--font-bold);
+  line-height: 1.2;
+  color: var(--color-primary);
+  margin-bottom: var(--space-md);
+}
+
+h1 {
+  font-size: var(--text-4xl);
+}
+
+h2 {
+  font-size: var(--text-3xl);
+}
+
+h3 {
+  font-size: var(--text-2xl);
+}
+
+h4 {
+  font-size: var(--text-xl);
+}
+
+p {
+  margin-bottom: var(--space-md);
+}
+
+/* Links con hover */
+a {
+  transition: color var(--transition-base);
+}
+
+a:hover {
+  color: var(--color-secondary);
+}
+
+/* Texto pequeño (footer, disclaimers) */
+small {
+  font-size: var(--text-sm);
+}
+
+/* Énfasis */
+strong, b {
+  font-weight: var(--font-bold);
+}
+
+em, i {
+  font-style: italic;
+}

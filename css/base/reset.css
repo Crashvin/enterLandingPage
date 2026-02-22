@@ -1,0 +1,77 @@
+/* 
+  Reset básico para consistencia entre navegadores
+  Basado en modern-normalize + custom tweaks
+*/
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  /* 1rem = 16px, facilita cálculos */
+  font-size: 16px;
+  /* Mejora renderizado de fuentes */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  /* Scroll suave para anclas */
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  line-height: 1.6;
+  text-rendering: optimizeSpeed;
+}
+
+/* Resetear listas */
+ul,
+ol {
+  list-style: none;
+}
+
+/* Links sin subrayado por defecto */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Imágenes responsivas por defecto */
+img,
+picture,
+video,
+canvas,
+svg {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+/* Formularios heredan tipografía */
+input,
+button,
+textarea,
+select {
+  font: inherit;
+}
+
+/* Botones sin estilos de navegador */
+button {
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+/* Remover outline feo, pero mantener accesibilidad */
+:focus-visible {
+  outline: 2px solid var(--color-secondary);
+  outline-offset: 2px;
+}
+
+/* Prevenir overflow en mobile */
+body {
+  overflow-x: hidden;
+}

@@ -1,0 +1,118 @@
+section {
+  margin: 0;
+  position: relative;
+}
+
+/*CLASES DE SPACING */
+.section {
+  padding: var(--space-4xl) 0; /* 96px arriba y abajo */
+}
+
+/* Sección compacta: menos padding */
+.section--compact {
+  padding: var(--space-3xl) 0; /* 64px */
+}
+
+/* Sección espaciosa: más padding */
+.section--spacious {
+  padding: var(--space-5xl) 0;
+}
+
+/* Sin padding superior */
+.section--no-top {
+  padding-top: 0;
+}
+
+/* Sin padding inferior */
+.section--no-bottom {
+  padding-bottom: 0;
+}
+
+/* FONDOS ALTERNADOS */
+
+/* Fondo blanco */
+.section--white {
+  background-color: var(--color-white);
+}
+
+/* Fondo claro/gris */
+.section--light {
+  background-color: var(--color-light);
+}
+
+/* Fondo oscuro */
+.section--dark {
+  background-color: var(--color-primary);
+  color: var(--color-white);
+}
+
+/* Fondo oscuro intenso */
+.section--darker {
+  background-color: var(--color-dark-blue);
+  color: var(--color-white);
+}
+
+/* SEPARADORES VISUALES */
+
+/* Línea divisoria superior */
+.section--bordered-top {
+  border-top: 1px solid rgba(26, 54, 78, 0.1);
+}
+
+/* Línea divisoria inferior */
+.section--bordered-bottom {
+  border-bottom: 1px solid rgba(26, 54, 78, 0.1);
+}
+
+/* Sombra sutil superior */
+.section--shadow-top {
+  box-shadow: inset 0 10px 20px -10px rgba(0, 0, 0, 0.1);
+}
+
+/* CONTENEDORES */
+
+/* Contenedor centrado con max-width */
+.section__container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 var(--space-md);
+}
+
+/* Contenedor ancho completo (para heros, etc) */
+.section__container--full {
+  max-width: 100%;
+  padding: 0 var(--space-lg);
+}
+
+/* Contenedor estrecho (para texto largo) */
+.section__container--narrow {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 0 var(--space-md);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+  .section {
+    padding: var(--space-3xl) 0; /* Reducir en mobile */
+  }
+  
+  .section--compact {
+    padding: var(--space-2xl) 0;
+  }
+  
+  .section--spacious {
+    padding: var(--space-4xl) 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .section {
+    padding: var(--space-2xl) 0;
+  }
+  
+  .section__container {
+    padding: 0 var(--space-sm);
+  }
+}

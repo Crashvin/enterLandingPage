@@ -1,0 +1,387 @@
+
+.certifications-experience {
+  /* Ya tiene padding del sistema .section */
+}
+
+/* CERTIFICACIONES */
+
+.certifications-block {
+  margin-bottom: var(--space-4xl);
+}
+
+.certifications-block__header {
+  text-align: center;
+  max-width: 900px;
+  margin: 0 auto var(--space-3xl);
+  
+  animation: fadeInUp 0.8s ease-out;
+}
+
+.certifications-block__title {
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: var(--font-bold);
+  color: var(--color-primary);
+  line-height: 1.2;
+  margin-bottom: var(--space-lg);
+}
+
+.certifications-block__title .highlight {
+  color: var(--color-primary);
+}
+
+.certifications-block__description {
+  font-size: var(--text-lg);
+  line-height: 1.8;
+  color: var(--color-dark-blue);
+}
+
+/* SLIDER DE CERTIFICACIONES */
+
+.certifications-slider {
+  position: relative;
+  overflow: hidden;
+  
+  padding: var(--space-3x1) 0;
+  margin-bottom: var(--space-2xl);
+  
+  /* Gradientes laterales para efecto fade */
+  -webkit-mask-image: linear-gradient(
+    to right,
+    transparent 0%,
+    black 10%,
+    black 90%,
+    transparent 100%
+  );
+  mask-image: linear-gradient(
+    to right,
+    transparent 0%,
+    black 10%,
+    black 90%,
+    transparent 100%
+  );
+}
+
+.certifications-slider__track {
+  display: flex;
+  gap: var(--space-3xl);
+  
+  /* Animación infinita de scroll */
+  animation: scroll 30s linear infinite;
+}
+
+/* Pausar al hacer hover */
+.certifications-slider:hover .certifications-slider__track {
+  animation-play-state: paused;
+}
+
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.certifications-slider__item {
+  flex-shrink: 0;
+  
+  /* Tamaño consistente */
+  width: 180px;
+  height: 100px;
+  
+  /* Centrar logo */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  
+  /* Fondo sutil */
+
+  background-image: url(/assets/images/cisco-partner.png);
+  border-radius: var(--border-radius-md);
+  border: 1px solid #00d4ff;
+  
+  padding: var(--space-xs);
+  
+  /* Transición */
+  transition: transform var(--transition-base),
+              background var(--transition-base);
+}
+
+.certifications-slider__item:hover {
+  transform: scale(1.05);
+  background: rgba(26, 54, 78, 0.05);
+}
+
+.cert-logo {
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  
+  /* Filtro para logos que necesiten ajuste de color */
+  filter: grayscale(20%);
+  opacity: 0.85;
+  
+  transition: opacity var(--transition-base),
+              filter var(--transition-base);
+}
+
+.certifications-slider__item:hover .cert-logo {
+  filter: grayscale(0%);
+  opacity: 1;
+  transform: scale(1.7);
+}
+
+/* FRASE DE CIERRE */
+
+.certifications-block__quote {
+  text-align: center;
+  font-size: var(--text-xl);
+  line-height: 1.6;
+  color: var(--color-primary);
+  font-style: italic;
+  
+  max-width: 700px;
+  margin: 0 auto;
+  
+  animation: fadeInUp 0.8s ease-out 0.4s backwards;
+}
+
+.certifications-block__quote strong {
+  font-weight: var(--font-bold);
+  color: var(--color-primary);
+}
+
+/* SEPARADOR */
+
+.section-divider {
+  height: 2px;
+  background: linear-gradient(
+    to right,
+    transparent 0%,
+    rgba(26, 54, 78, 0.2) 50%,
+    transparent 100%
+  );
+  margin: var(--space-4xl) 0;
+}
+
+/* PARTE 2: EXPERIENCIA */
+
+.experience-block {
+  margin-bottom: var(--space-4xl);
+}
+
+.experience-block__header {
+  text-align: center;
+  max-width: 900px;
+  margin: 0 auto var(--space-3xl);
+  
+  animation: fadeInUp 0.8s ease-out 0.2s backwards;
+}
+
+.experience-block__title {
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: var(--font-bold);
+  color: var(--color-primary);
+  line-height: 1.2;
+  margin-bottom: var(--space-lg);
+}
+
+.experience-block__title .highlight {
+  color: var(--color-primary);
+}
+
+.experience-block__description {
+  font-size: var(--text-lg);
+  line-height: 1.8;
+  color: var(--color-dark-blue);
+}
+
+/* STATS EXPERIENCIA */
+
+.experience-block__stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-2xl);
+  
+  animation: fadeInUp 0.8s ease-out 0.4s backwards;
+}
+
+.experience-stat {
+  background: var(--color-light);
+  border-radius: var(--border-radius-lg);
+  padding: var(--space-2xl);
+  
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: var(--space-lg);
+  
+  border: 2px solid rgba(26, 54, 78, 0.08);
+  
+  transition: transform var(--transition-base),
+              border-color var(--transition-base),
+              box-shadow var(--transition-base);
+}
+
+.experience-stat:hover {
+  transform: translateY(-6px);
+  border-color: var(--color-secondary);
+  box-shadow: var(--shadow-md);
+}
+
+/* Icono */
+.experience-stat__icon {
+  width: 72px;
+  height: 72px;
+  
+  background: linear-gradient(135deg, 
+    rgba(189, 8, 39, 0.8) 0%, 
+    rgba(26, 54, 78, 0.8) 100%
+  );
+  
+  border-radius: 50%;
+  
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  
+  color: var(--color-secondary);
+  
+  transition: transform var(--transition-base);
+}
+
+.experience-stat:hover .experience-stat__icon {
+  transform: scale(1.1);
+}
+
+/* Contenido */
+.experience-stat__content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+}
+
+.experience-stat__number {
+  font-family: var(--font-logo);
+  font-size: var(--text-2xl);
+  font-weight: var(--font-bold);
+  color: var(--color-primary);
+}
+
+.experience-stat__label {
+  font-size: var(--text-base);
+  color: rgba(14, 26, 48, 0.7);
+  line-height: 1.4;
+}
+
+/* CTA FINAL */
+
+.certifications-experience__cta {
+  text-align: center;
+  animation: fadeInUp 0.8s ease-out 0.6s backwards;
+}
+
+/* Variante CYAN del botón glow */
+.btn-glow--cyan {
+  /* Sobrescribir rojo con cyan */
+  background: linear-gradient(135deg, #00d4ff 0%, #0099cc 100%);
+  
+  /* Glow cyan */
+  box-shadow: 
+    0 4px 15px rgba(0, 212, 255, 0.4),
+    0 0 30px rgba(0, 212, 255, 0.2);
+}
+
+.btn-glow--cyan:hover {
+  box-shadow: 
+    0 6px 20px rgba(0, 212, 255, 0.5),
+    0 0 40px rgba(0, 212, 255, 0.3);
+}
+
+/* ANIMACIÓN COMÚN */
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* RESPONSIVE */
+
+/* Tablet */
+@media (max-width: 968px) {
+  .certifications-slider__item {
+    width: 160px;
+    height: 90px;
+  }
+  
+  .cert-logo {
+    max-height: 60px;
+  }
+  
+  .experience-block__stats {
+    grid-template-columns: 1fr;
+    gap: var(--space-xl);
+  }
+  
+  .experience-stat {
+    flex-direction: row;
+    text-align: left;
+  }
+  
+  .experience-stat__content {
+    align-items: flex-start;
+  }
+}
+
+/* Mobile */
+@media (max-width: 640px) {
+  .certifications-block__title,
+  .experience-block__title {
+    font-size: 1.75rem;
+  }
+  
+  .certifications-block__description,
+  .experience-block__description {
+    font-size: var(--text-base);
+  }
+  
+  .certifications-slider__item {
+    width: 140px;
+    height: 80px;
+  }
+  
+  .cert-logo {
+    max-height: 50px;
+  }
+  
+  .certifications-block__quote {
+    font-size: var(--text-base);
+  }
+  
+  .experience-stat {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .experience-stat__content {
+    align-items: center;
+  }
+  
+  .experience-stat__icon {
+    width: 64px;
+    height: 64px;
+  }
+  
+  .btn-glow--cyan {
+    width: 100%;
+  }
+}

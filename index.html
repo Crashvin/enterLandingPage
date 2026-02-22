@@ -1,0 +1,1587 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO básico -->
+    <meta name="description" content="Enter - Soluciones tecnológicas empresariales. Enterprise Networking, Ciberseguridad, Cisco Webex y Servicios Administrados 24/7.">
+    <meta name="keywords" content="networking empresarial, ciberseguridad, cisco, servicios TI, NOC 24/7">
+
+    <!-- Open Graph para redes sociales -->
+    <meta property="og:title" content="Enter - Keep it Simple">
+    <meta property="og:description" content="Soluciones tecnológicas integrales para empresas">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://entercs.com.mx">
+
+    <title>Enter - Soluciones Tecnológicas Empresariales | Keep it Simple</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="assets/icons/ENTER_LOGO_ICON.png">
+
+    <!-- Preload de fuentes críticas -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+    <!-- CSS principal -->
+     <link rel="stylesheet" href="css/main.css">
+
+</head>
+<body>
+    <header class="header" role="banner">
+        <div class="header__container">
+            
+            <!-- Logo -->
+            <a href="" class="header__logo" aria-label="Enter - Volver al inicio">
+                <img src="assets/images/ENTER_HORIZONTAL.png" alt="Enter - Keep it simple" width="160" height="40">
+            </a>
+            
+            <!-- Botón hamburguesa (solo visible en mobile) -->
+            <button 
+                class="header__hamburger" 
+                aria-label="Abrir menú de navegación"
+                aria-expanded="false"
+                aria-controls="main-nav"
+                id="menu-toggle">
+                <span class="hamburger__line"></span>
+                <span class="hamburger__line"></span>
+                <span class="hamburger__line"></span>
+            </button>
+            
+            <!-- Navegación principal -->
+            <nav class="header__nav" id="main-nav" role="navigation">
+                <ul class="nav__list">
+        
+        <li class="nav__item">
+            <a href="#home" class="nav__link">Home</a>
+        </li>
+        
+        <li class="nav__item">
+            <a href="#nosotros" class="nav__link">Nosotros</a>
+        </li>
+        
+        <!-- SOLUCIONES - Dropdown -->
+        <li class="nav__item nav__item--dropdown">
+            <button 
+                class="nav__link nav__link--dropdown" 
+                aria-haspopup="true"
+                aria-expanded="false">
+                Soluciones
+                <svg class="dropdown__icon" width="12" height="8" viewBox="0 0 12 8" fill="currentColor">
+                    <path d="M1 1L6 6L11 1"/>
+                </svg>
+            </button>
+            
+            <ul class="dropdown__menu" role="menu">
+                <li class="dropdown__item">
+                    <a href="#data-center" class="dropdown__link" role="menuitem">
+                        Data Center
+                    </a>
+                </li>
+                <li class="dropdown__item">
+                    <a href="#enterprise-networking" class="dropdown__link" role="menuitem">
+                        Enterprise Networking
+                    </a>
+                </li>
+                <li class="dropdown__item">
+                    <a href="#colaboracion" class="dropdown__link" role="menuitem">
+                        Colaboración Inteligente
+                    </a>
+                </li>
+                <li class="dropdown__item">
+                    <a href="#seguridad" class="dropdown__link" role="menuitem">
+                        Seguridad
+                    </a>
+                </li>
+            </ul>
+        </li>
+        
+        <!-- SERVICIOS - Dropdown -->
+        <li class="nav__item nav__item--dropdown">
+            <button 
+                class="nav__link nav__link--dropdown" 
+                aria-haspopup="true"
+                aria-expanded="false">
+                Servicios
+                <svg class="dropdown__icon" width="12" height="8" viewBox="0 0 12 8" fill="currentColor">
+                    <path d="M1 1L6 6L11 1"/>
+                </svg>
+            </button>
+            
+            <ul class="dropdown__menu" role="menu">
+                <li class="dropdown__item">
+                    <a href="#noc" class="dropdown__link" role="menuitem">
+                        NOC: Mesa de Soporte
+                    </a>
+                </li>
+                <li class="dropdown__item">
+                    <a href="#servicios-administrados" class="dropdown__link" role="menuitem">
+                        Servicios Administrados
+                    </a>
+                </li>
+            </ul>
+        </li>
+        
+        <li class="nav__item">
+            <a href="#ia" class="nav__link">IA</a>
+        </li>
+        
+        <li class="nav__item">
+            <a href="#industria" class="nav__link">Industria</a>
+        </li>
+        
+        <!-- RECURSOS - Dropdown -->
+        <li class="nav__item nav__item--dropdown">
+            <button 
+                class="nav__link nav__link--dropdown" 
+                aria-haspopup="true"
+                aria-expanded="false">
+                Recursos
+                <svg class="dropdown__icon" width="12" height="8" viewBox="0 0 12 8" fill="currentColor">
+                    <path d="M1 1L6 6L11 1"/>
+                </svg>
+            </button>
+            
+            <ul class="dropdown__menu" role="menu">
+                <li class="dropdown__item">
+                    <a href="#blog" class="dropdown__link" role="menuitem">
+                        Blog
+                    </a>
+                </li>
+                <li class="dropdown__item">
+                    <a href="#noticias" class="dropdown__link" role="menuitem">
+                        Noticias
+                    </a>
+                </li>
+                <li class="dropdown__item">
+                    <a href="#descargables" class="dropdown__link" role="menuitem">
+                        Descargables
+                    </a>
+                </li>
+            </ul>
+        </li>
+        
+        <!-- CTA -->
+        <li class="nav__item nav__item--cta">
+            <a href="#contacto" class="nav__cta">Contacto</a>
+        </li>
+        
+                </ul>
+        </nav>       
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+        <div class="hero__container">
+            
+            <!-- Contenido (Izquierda) -->
+            <div class="hero__content">
+                
+                <!-- Heading principal -->
+                <h1 class="hero__title">
+                    35 años impulsando la 
+                    transformación digital
+                    y protegiendo los activos críticos de México
+                </h1>
+                
+                <!-- Descripción -->
+                <p class="hero__description">
+                    Diseñamos, integramos y operamos soluciones de infraestructura de TI, 
+                    telecomunicaciones y data centers que garantizan continuidad, 
+                    escalabilidad y seguridad para entornos complejos.
+                </p>
+                
+                <!-- CTAs -->
+                <div class="hero__ctas">
+                    <a href="#soluciones" class="btn btn--primary">
+                        Explora nuestras Soluciones
+                    </a>
+                    <a href="#nosotros" class="btn btn--secondary">
+                        Conoce más
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor">
+                            <path d="M10 3L9 4L15 10L9 16L10 17L17 10L10 3Z"/>
+                        </svg>
+                    </a>
+                </div>
+                
+            </div>
+            
+            <!-- Visual (Derecha) -->
+            <div class="hero__visual">
+                <!-- Patrón circular decorativo -->
+                <div class="hero__pattern" aria-hidden="true"></div>
+                
+                <!-- Imagen principal -->
+                <div class="hero__image-wrapper">
+                    <img 
+                        src="https://images.unsplash.com/photo-1683322499436-f4383dd59f5a?q=80&w=1171&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" 
+                        alt="Centro de datos moderno Enter - Infraestructura tecnológica empresarial"
+                        class="hero__image"
+                        loading="eager"
+                    >
+                </div>
+                
+                <!-- Stats flotantes (opcional) -->
+                <div class="hero__stat hero__stat--1">
+                    <span class="stat__number">24/7</span>
+                    <span class="stat__label">NOC Activo</span>
+                </div>
+                
+                <div class="hero__stat hero__stat--2">
+                    <span class="stat__number">99.9%</span>
+                    <span class="stat__label">Uptime</span>
+                </div>
+            </div>
+            
+        </div>  
+    </section>
+
+    <!-- ABOUT INTRO - "Keep IT Simple" -->
+    <section class="about-intro" id="keep-it-simple">
+        <div class="about-intro__container">
+            
+            <!-- Logo/Icono decorativo -->
+            <div class="about-intro__icon" aria-hidden="true">
+                <svg width="80" height="80" viewBox="0 0 80 80" fill="none">
+                    
+            <!-- Círculo del logo Enter simplificado -->
+
+                    <circle cx="40" cy="40" r="38" stroke="currentColor" stroke-width="3"/>
+                    <circle cx="40" cy="40" r="25" fill="currentColor" opacity="0.2"/>
+                    <rect x="30" y="37" width="20" height="6" rx="3" fill="currentColor"/>
+                </svg>
+            </div>
+            
+            <!-- Contenido -->
+            <div class="about-intro__content">
+                
+                <h2 class="about-intro__title">
+                    Entendemos que la tecnología no es un fin en sí mismo
+                </h2>
+                
+                <div class="about-intro__text">
+                    <p>
+                        La tecnología es un <strong>habilitador para la operación, 
+                        la productividad y la continuidad</strong> de las organizaciones. 
+                        No debe generar complejidad adicional, sino simplificar procesos 
+                        y permitir que tu equipo se enfoque en lo que realmente importa: 
+                        tu negocio.
+                    </p>
+                    
+                    <p>
+                        Por esto, nuestro enfoque <strong class="keep-it-simple">"Keep IT Simple"</strong> 
+                        elimina la complejidad tecnológica y permite la transformación digital 
+                        de las organizaciones a través de soluciones personalizadas, flexibles 
+                        y escalables.
+                    </p>
+                </div>
+                
+            </div>
+            
+        </div>
+    </section>
+
+    <!-- RESULTADOS DEL NEGOCIO - Diferenciadores -->
+    <section class="section section--light business-results" id="resultados">
+        <div class="section__container">
+            
+            <!-- Header de la sección -->
+            <div class="business-results__header">
+                <h2 class="business-results__title">
+                    De la Tecnología a los 
+                    <span class="highlight">Resultados del Negocio</span>
+                </h2>
+                
+                <p class="business-results__intro">
+                    Cada solución que implementamos está pensada para reducir riesgos, 
+                    optimizar recursos y generar valor real para el negocio. Nuestro 
+                    diferencial no está solo en la tecnología que integramos, sino en 
+                    <strong>cómo la diseñamos, cómo la implementamos y cómo la operamos</strong>.
+                </p>
+            </div>
+            
+            <!-- Grid de diferenciadores -->
+            <div class="business-results__grid">
+                
+                <!-- Item 1: Socio Estratégico -->
+                <div class="result-card">
+                    <div class="result-card__icon">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                            <!-- Icono: Handshake/Partnership -->
+                            <circle cx="24" cy="24" r="22" stroke="currentColor" stroke-width="2"/>
+                            <path d="M16 24L20 28L32 16" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3 class="result-card__title">Socio estratégico</h3>
+                    <p class="result-card__description">
+                        Ofrecemos acompañamiento consultivo, con un enfoque no transaccional.
+                    </p>
+                </div>
+                
+                <!-- Item 2: Operación 24/7 -->
+                <div class="result-card">
+                    <div class="result-card__icon">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                            <!-- Icono: 24/7 Clock -->
+                            <circle cx="24" cy="24" r="22" stroke="currentColor" stroke-width="2"/>
+                            <path d="M24 12V24L32 28" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+                            <circle cx="24" cy="24" r="2" fill="currentColor"/>
+                        </svg>
+                    </div>
+                    <h3 class="result-card__title">Operación 24/7</h3>
+                    <p class="result-card__description">
+                        Contamos con un Centro de Operaciones de Red (NOC) propio para 
+                        el monitoreo y la respuesta continua.
+                    </p>
+                </div>
+                
+                <!-- Item 3: Modelo OPEX -->
+                <div class="result-card">
+                    <div class="result-card__icon">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                            <!-- Icono: Chart/Growth -->
+                            <circle cx="24" cy="24" r="22" stroke="currentColor" stroke-width="2"/>
+                            <path d="M16 28L22 22L26 26L32 18" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M28 18H32V22" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3 class="result-card__title">Modelo OPEX</h3>
+                    <p class="result-card__description">
+                        Proveemos servicios administrados bajo un esquema de costos 
+                        operacionales predecibles.
+                    </p>
+                </div>
+                
+                <!-- Item 4: Ingeniería Multidisciplinaria -->
+                <div class="result-card">
+                    <div class="result-card__icon">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                            <!-- Icono: Network/Integration -->
+                            <circle cx="24" cy="24" r="22" stroke="currentColor" stroke-width="2"/>
+                            <circle cx="24" cy="24" r="4" fill="currentColor"/>
+                            <circle cx="16" cy="16" r="3" fill="currentColor"/>
+                            <circle cx="32" cy="16" r="3" fill="currentColor"/>
+                            <circle cx="16" cy="32" r="3" fill="currentColor"/>
+                            <circle cx="32" cy="32" r="3" fill="currentColor"/>
+                            <line x1="20" y1="20" x2="24" y2="24" stroke="currentColor" stroke-width="2"/>
+                            <line x1="28" y1="20" x2="24" y2="24" stroke="currentColor" stroke-width="2"/>
+                            <line x1="20" y1="28" x2="24" y2="24" stroke="currentColor" stroke-width="2"/>
+                            <line x1="28" y1="28" x2="24" y2="24" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h3 class="result-card__title">Ingeniería multidisciplinaria</h3>
+                    <p class="result-card__description">
+                        Desarrollamos arquitecturas integrales, eliminando la 
+                        fragmentación y los silos.
+                    </p>
+                </div>
+                
+            </div>
+            
+        </div>
+    </section>
+
+    <!-- SERVICIOS - Portafolio Integrado -->
+    <section class="section section--white services-portfolio" id="servicios">
+        <div class="section__container">
+            
+            <!-- Header -->
+            <div class="services-portfolio__header">
+                <h2 class="services-portfolio__title">
+                    Un Portafolio Integrado, 
+                    <span class="highlight">operado con disciplina</span>
+                </h2>
+                <p class="services-portfolio__subtitle">Soluciones Empresariales</p>
+            </div>
+            
+            <!-- Grid de servicios -->
+            <div class="services-portfolio__grid">
+                
+                <!-- Card 1: Seguridad Integral -->
+                <article class="service-card">
+                    <div class="service-card__icon">
+                        <svg width="56" height="56" viewBox="0 0 56 56" fill="none">
+                            <!-- Shield icon -->
+                            <path d="M28 8L12 14V26C12 36 20 44 28 48C36 44 44 36 44 26V14L28 8Z" 
+                                stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M22 28L26 32L34 22" 
+                                stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-card__title">Seguridad Integral</h3>
+                    <p class="service-card__description">
+                        Protección avanzada antes, durante y después de cualquier amenaza.
+                    </p>
+                    <a href="#seguridad" class="service-card__cta">
+                        Conoce Más
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+                            <path d="M8 3L7 4L11 8L7 12L8 13L13 8L8 3Z"/>
+                        </svg>
+                    </a>
+                </article>
+                
+                <!-- Card 2: Networking Empresarial -->
+                <article class="service-card">
+                    <div class="service-card__icon">
+                        <svg width="56" height="56" viewBox="0 0 56 56" fill="none">
+                            <!-- Network icon -->
+                            <circle cx="28" cy="28" r="4" fill="currentColor"/>
+                            <circle cx="14" cy="14" r="3" fill="currentColor"/>
+                            <circle cx="42" cy="14" r="3" fill="currentColor"/>
+                            <circle cx="14" cy="42" r="3" fill="currentColor"/>
+                            <circle cx="42" cy="42" r="3" fill="currentColor"/>
+                            <line x1="17" y1="17" x2="25" y2="25" stroke="currentColor" stroke-width="2"/>
+                            <line x1="39" y1="17" x2="31" y2="25" stroke="currentColor" stroke-width="2"/>
+                            <line x1="17" y1="39" x2="25" y2="31" stroke="currentColor" stroke-width="2"/>
+                            <line x1="39" y1="39" x2="31" y2="31" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-card__title">Networking Empresarial</h3>
+                    <p class="service-card__description">
+                        Soluciones de conectividad modernas, incluyendo SD-WAN, Wi-Fi avanzado 
+                        y automatización de red.
+                    </p>
+                    <a href="#networking" class="service-card__cta">
+                        Conoce Más
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+                            <path d="M8 3L7 4L11 8L7 12L8 13L13 8L8 3Z"/>
+                        </svg>
+                    </a>
+                </article>
+                
+                <!-- Card 3: Data Center Moderno -->
+                <article class="service-card">
+                    <div class="service-card__icon">
+                        <svg width="56" height="56" viewBox="0 0 56 56" fill="none">
+                            <!-- Server/Data center icon -->
+                            <rect x="12" y="12" width="32" height="10" rx="2" stroke="currentColor" stroke-width="2.5"/>
+                            <rect x="12" y="26" width="32" height="10" rx="2" stroke="currentColor" stroke-width="2.5"/>
+                            <rect x="12" y="40" width="32" height="10" rx="2" stroke="currentColor" stroke-width="2.5"/>
+                            <circle cx="18" cy="17" r="1.5" fill="currentColor"/>
+                            <circle cx="18" cy="31" r="1.5" fill="currentColor"/>
+                            <circle cx="18" cy="45" r="1.5" fill="currentColor"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-card__title">Data Center Moderno</h3>
+                    <p class="service-card__description">
+                        Infraestructura de centro de datos resiliente y de última generación.
+                    </p>
+                    <a href="#datacenter" class="service-card__cta">
+                        Conoce Más
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+                            <path d="M8 3L7 4L11 8L7 12L8 13L13 8L8 3Z"/>
+                        </svg>
+                    </a>
+                </article>
+                
+                <!-- Card 4: Colaboración Inteligente -->
+                <article class="service-card">
+                    <div class="service-card__icon">
+                        <svg width="56" height="56" viewBox="0 0 56 56" fill="none">
+                            <!-- Collaboration icon -->
+                            <circle cx="20" cy="18" r="6" stroke="currentColor" stroke-width="2.5"/>
+                            <circle cx="36" cy="18" r="6" stroke="currentColor" stroke-width="2.5"/>
+                            <path d="M12 44C12 38 16 34 20 34C24 34 28 38 28 44" 
+                                stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+                            <path d="M28 44C28 38 32 34 36 34C40 34 44 38 44 44" 
+                                stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-card__title">Colaboración Inteligente</h3>
+                    <p class="service-card__description">
+                        Optimización del trabajo híbrido, centros de contacto (Contact Center) 
+                        y telefonía IP impulsada por IA.
+                    </p>
+                    <a href="#colaboracion" class="service-card__cta">
+                        Conoce Más
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+                            <path d="M8 3L7 4L11 8L7 12L8 13L13 8L8 3Z"/>
+                        </svg>
+                    </a>
+                </article>
+                
+                <!-- Card 5: IA Aplicada -->
+                <article class="service-card">
+                    <div class="service-card__icon">
+                        <svg width="56" height="56" viewBox="0 0 56 56" fill="none">
+                            <!-- AI/Brain icon -->
+                            <circle cx="28" cy="28" r="18" stroke="currentColor" stroke-width="2.5"/>
+                            <path d="M20 28C20 24 22 20 28 20C34 20 36 24 36 28" 
+                                stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+                            <circle cx="23" cy="26" r="2" fill="currentColor"/>
+                            <circle cx="33" cy="26" r="2" fill="currentColor"/>
+                            <path d="M24 34C24 34 26 36 28 36C30 36 32 34 32 34" 
+                                stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-card__title">Inteligencia Artificial Aplicada</h3>
+                    <p class="service-card__description">
+                        Implementación de IA para analítica de negocio, visión por computadora 
+                        y automatización de procesos.
+                    </p>
+                    <a href="#ia" class="service-card__cta">
+                        Conoce Más
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+                            <path d="M8 3L7 4L11 8L7 12L8 13L13 8L8 3Z"/>
+                        </svg>
+                    </a>
+                </article>
+                
+                <!-- Card 6: Servicios Avanzados -->
+                <article class="service-card">
+                    <div class="service-card__icon">
+                        <svg width="56" height="56" viewBox="0 0 56 56" fill="none">
+                            <!-- Tools/Settings icon -->
+                            <circle cx="28" cy="28" r="8" stroke="currentColor" stroke-width="2.5"/>
+                            <path d="M28 12V16M28 40V44M44 28H40M16 28H12" 
+                                stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+                            <path d="M38 18L35.5 20.5M20.5 35.5L18 38M38 38L35.5 35.5M20.5 20.5L18 18" 
+                                stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-card__title">Servicios Avanzados</h3>
+                    <p class="service-card__description">
+                        Pólizas especializadas para asegurar la continuidad operativa y 
+                        una rápida restauración ante incidentes.
+                    </p>
+                    <a href="#servicios-avanzados" class="service-card__cta">
+                        Conoce Más
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+                            <path d="M8 3L7 4L11 8L7 12L8 13L13 8L8 3Z"/>
+                        </svg>
+                    </a>
+                </article>
+                
+                <!-- Card 7: Servicios Administrados -->
+                <article class="service-card service-card--featured">
+                    <div class="service-card__badge">Más Popular</div>
+                    <div class="service-card__icon">
+                        <svg width="56" height="56" viewBox="0 0 56 56" fill="none">
+                            <!-- 24/7 Support icon -->
+                            <circle cx="28" cy="28" r="18" stroke="currentColor" stroke-width="2.5"/>
+                            <path d="M28 16V28L36 32" 
+                                stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+                            <text x="20" y="12" font-size="8" fill="currentColor" font-weight="bold">24/7</text>
+                        </svg>
+                    </div>
+                    <h3 class="service-card__title">Servicios Administrados</h3>
+                    <p class="service-card__description">
+                        Operación y soporte continuo garantizado mediante Acuerdos de Nivel 
+                        de Servicio (SLAs).
+                    </p>
+                    <a href="#managed-services" class="service-card__cta">
+                        Conoce Más
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+                            <path d="M8 3L7 4L11 8L7 12L8 13L13 8L8 3Z"/>
+                        </svg>
+                    </a>
+                </article>
+                
+            </div>
+            
+        </div>
+    </section>
+
+    <!-- NOC 24/7 - Monitoreo Continuo -->
+    <section class="section section--darker noc-section" id="noc">
+        <div class="section__container">
+            
+            <div class="noc-section__wrapper">
+                
+                <!-- Lado izquierdo: Contenido -->
+                <div class="noc-section__content">
+                    
+                    <!-- Badge 24/7 -->
+                    <div class="noc-section__badge">
+                        <span class="badge__dot"></span>
+                        <span class="badge__text">Activo 24/7/365</span>
+                    </div>
+                    
+                    <!-- Título -->
+                    <h2 class="noc-section__title">
+                        Monitoreo inteligente para una 
+                        <span class="highlight">infraestructura confiable</span>
+                    </h2>
+                    
+                    <!-- Descripción -->
+                    <p class="noc-section__description">
+                        Monitoreamos, gestionamos y protegemos tu infraestructura TI 24/7 
+                        desde nuestro NOC, para que tu operación nunca se detenga.
+                    </p>
+                    
+                    <!-- Features List -->
+                    <ul class="noc-section__features">
+                        <li class="feature-item">
+                            <svg class="feature-item__icon" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2"/>
+                                <path d="M8 12L11 15L16 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            <span class="feature-item__text">Monitoreo continuo 24/7</span>
+                        </li>
+                        <li class="feature-item">
+                            <svg class="feature-item__icon" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2"/>
+                                <path d="M8 12L11 15L16 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            <span class="feature-item__text">Atención proactiva de incidentes</span>
+                        </li>
+                        <li class="feature-item">
+                            <svg class="feature-item__icon" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2"/>
+                                <path d="M8 12L11 15L16 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            <span class="feature-item__text">Gestión integral de pólizas de mantenimiento y soporte</span>
+                        </li>
+                        <li class="feature-item">
+                            <svg class="feature-item__icon" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2"/>
+                                <path d="M8 12L11 15L16 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            <span class="feature-item__text">Mayor disponibilidad y continuidad operativa</span>
+                        </li>
+                    </ul>
+                    
+                    <!-- CTA Button (estilo de la referencia) -->
+                    <a href="#contacto" class="btn-glow">
+                        Conoce nuestro NOC
+                    </a>
+                    
+                </div>
+                
+                <!-- Lado derecho: Visual/Stats -->
+                <div class="noc-section__visual">
+                    
+                    <!-- Stats en círculos -->
+                    <div class="noc-stats">
+                        
+                        <div class="noc-stat noc-stat--large">
+                            <div class="noc-stat__circle">
+                                <svg class="noc-stat__ring" viewBox="0 0 200 200">
+                                    <circle cx="100" cy="100" r="90" 
+                                            fill="none" 
+                                            stroke="rgba(255,255,255,0.1)" 
+                                            stroke-width="8"/>
+                                    <circle cx="100" cy="100" r="90" 
+                                            fill="none" 
+                                            stroke="#00d4ff" 
+                                            stroke-width="8"
+                                            stroke-dasharray="565"
+                                            stroke-dashoffset="56"
+                                            stroke-linecap="round"
+                                            class="noc-stat__progress"/>
+                                </svg>
+                                <div class="noc-stat__content">
+                                    <span class="noc-stat__number">24/7</span>
+                                    <span class="noc-stat__label">Monitoreo</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="noc-stat noc-stat--small noc-stat--1">
+                            <span class="noc-stat__number">99.9%</span>
+                            <span class="noc-stat__label">Uptime</span>
+                        </div>
+                        
+                        <div class="noc-stat noc-stat--small noc-stat--2">
+                            <span class="noc-stat__number">&lt;5min</span>
+                            <span class="noc-stat__label">Respuesta</span>
+                        </div>
+                        
+                    </div>
+                    
+                </div>
+                
+            </div>
+            
+        </div>
+    </section>
+
+    <!-- INDUSTRIAS -->
+    <section class="section section--light industries-section" id="industrias">
+        <div class="section__container">
+            
+            <!-- Header -->
+            <div class="industries-section__header">
+                <h2 class="industries-section__title">
+                    Entendemos los Retos de 
+                    <span class="highlight">Cada Industria</span>
+                </h2>
+                <p class="industries-section__description">
+                    Trabajamos con organizaciones que operan en entornos exigentes y 
+                    altamente regulados, donde la continuidad y la confiabilidad no son opcionales.
+                </p>
+            </div>
+            
+            <!-- Grid de Industrias -->
+            <div class="industries-section__grid">
+                
+                <!-- Industria 1: Gobierno -->
+                <div class="industry-card">
+                    <div class="industry-card__icon">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                            <!-- Edificio gobierno -->
+                            <rect x="8" y="16" width="32" height="24" stroke="currentColor" stroke-width="2"/>
+                            <path d="M24 8L6 16H42L24 8Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                            <rect x="14" y="22" width="4" height="12" fill="currentColor"/>
+                            <rect x="22" y="22" width="4" height="12" fill="currentColor"/>
+                            <rect x="30" y="22" width="4" height="12" fill="currentColor"/>
+                        </svg>
+                    </div>
+                    <h3 class="industry-card__name">Gobierno</h3>
+                </div>
+                
+                <!-- Industria 2: Educación -->
+                <div class="industry-card">
+                    <div class="industry-card__icon">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                            <!-- Birrete graduación -->
+                            <path d="M24 12L8 18L24 24L40 18L24 12Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                            <path d="M12 21V29L24 34L36 29V21" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M40 18V28" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h3 class="industry-card__name">Educación</h3>
+                </div>
+                
+                <!-- Industria 3: Servicios Financieros -->
+                <div class="industry-card">
+                    <div class="industry-card__icon">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                            <!-- Edificio banco/finanzas -->
+                            <rect x="10" y="18" width="28" height="22" stroke="currentColor" stroke-width="2"/>
+                            <path d="M24 8L6 18H42L24 8Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                            <line x1="16" y1="24" x2="16" y2="34" stroke="currentColor" stroke-width="2"/>
+                            <line x1="24" y1="24" x2="24" y2="34" stroke="currentColor" stroke-width="2"/>
+                            <line x1="32" y1="24" x2="32" y2="34" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h3 class="industry-card__name">Servicios financieros</h3>
+                </div>
+                
+                <!-- Industria 4: Servicios de Salud -->
+                <div class="industry-card">
+                    <div class="industry-card__icon">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                            <!-- Cruz médica -->
+                            <circle cx="24" cy="24" r="18" stroke="currentColor" stroke-width="2"/>
+                            <path d="M24 14V34M14 24H34" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h3 class="industry-card__name">Servicios de salud</h3>
+                </div>
+                
+                <!-- Industria 5: Manufactura -->
+                <div class="industry-card">
+                    <div class="industry-card__icon">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                            <!-- Engranaje/fábrica -->
+                            <circle cx="24" cy="24" r="10" stroke="currentColor" stroke-width="2"/>
+                            <circle cx="24" cy="24" r="4" fill="currentColor"/>
+                            <path d="M24 8V14M24 34V40M40 24H34M14 24H8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            <path d="M34 14L30 18M18 30L14 34M34 34L30 30M18 18L14 14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h3 class="industry-card__name">Manufactura</h3>
+                </div>
+                
+                <!-- Industria 6: Energía -->
+                <div class="industry-card">
+                    <div class="industry-card__icon">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                            <!-- Rayo/electricidad -->
+                            <path d="M28 8L14 26H24L20 40L34 22H24L28 8Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3 class="industry-card__name">Energía</h3>
+                </div>
+                
+                <!-- Industria 7: Oil & Gas -->
+                <div class="industry-card">
+                    <div class="industry-card__icon">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                            <!-- Plataforma petrolera -->
+                            <rect x="20" y="28" width="8" height="12" stroke="currentColor" stroke-width="2"/>
+                            <path d="M16 28L24 8L32 28" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                            <circle cx="24" cy="14" r="3" stroke="currentColor" stroke-width="2"/>
+                            <line x1="12" y1="40" x2="36" y2="40" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h3 class="industry-card__name">Oil & Gas</h3>
+                </div>
+                
+                <!-- Industria 8: Entretenimiento -->
+                <div class="industry-card">
+                    <div class="industry-card__icon">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                            <!-- Play/Media -->
+                            <circle cx="24" cy="24" r="18" stroke="currentColor" stroke-width="2"/>
+                            <path d="M20 16L34 24L20 32V16Z" fill="currentColor"/>
+                        </svg>
+                    </div>
+                    <h3 class="industry-card__name">Entretenimiento</h3>
+                </div>
+                
+                <!-- Industria 9: Transporte -->
+                <div class="industry-card">
+                    <div class="industry-card__icon">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                            <!-- Camión/Transporte -->
+                            <rect x="8" y="18" width="24" height="14" rx="2" stroke="currentColor" stroke-width="2"/>
+                            <rect x="32" y="24" width="8" height="8" rx="1" stroke="currentColor" stroke-width="2"/>
+                            <circle cx="16" cy="36" r="3" stroke="currentColor" stroke-width="2"/>
+                            <circle cx="32" cy="36" r="3" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h3 class="industry-card__name">Transporte</h3>
+                </div>
+                
+            </div>
+            
+            <!-- CTA -->
+            <div class="industries-section__cta">
+                <a href="#contacto" class="btn-glow btn-glow--red">
+                    Conoce Más de Nuestros Proyectos
+                </a>
+            </div>
+            
+        </div>
+    </section>
+
+    <!-- CERTIFICACIONES Y EXPERIENCIA -->
+    <section class="section section--white certifications-experience" id="certificaciones">
+        <div class="section__container">
+            
+            <!-- ========== PARTE 1: CERTIFICACIONES ========== -->
+            <div class="certifications-block">
+                
+                <!-- Header -->
+                <div class="certifications-block__header">
+                    <h2 class="certifications-block__title">
+                        Certificaciones y 
+                        <span class="highlight">Estándares</span>
+                    </h2>
+                    <p class="certifications-block__description">
+                        Nuestro equipo cuenta con las más altas Certificaciones técnicas y 
+                        especializaciones que garantizan la correcta planeación, implementación 
+                        y operación de infraestructura tecnológica conforme a las mejores 
+                        prácticas del mercado.
+                    </p>
+                </div>
+                
+                <!-- Slider de Logos (animación infinita) -->
+                <div class="certifications-slider">
+                    <div class="certifications-slider__track">
+                        
+                        <!-- Primera serie de logos (se duplica para loop infinito) -->
+                        <div class="certifications-slider__item">
+                            <img src="assets/images/cisco-partner.png" alt="Cisco Gold Partner" class="cert-logo">
+                        </div>
+                        <div class="certifications-slider__item">
+                            <img src="assets/images/cisco-partner.png" alt="Cisco Master Collaboration" class="cert-logo">
+                        </div>
+                        <div class="certifications-slider__item">
+                            <img src="assets/images/cisco-partner.png" alt="Cisco Security Specialist" class="cert-logo">
+                        </div>
+                        <div class="certifications-slider__item">
+                            <img src="assets/images/cisco-partner.png" alt="ISO 27001" class="cert-logo">
+                        </div>
+                        <div class="certifications-slider__item">
+                            <img src="assets/images/cisco-partner.png" alt="ISO 20000" class="cert-logo">
+                        </div>
+                        <div class="certifications-slider__item">
+                            <img src="assets/images/cisco-partner.png" alt="ITIL Certified" class="cert-logo">
+                        </div>
+                        
+                        <!-- Duplicado para loop infinito (mismo contenido) -->
+                        <div class="certifications-slider__item">
+                            <img src="assets/images/cisco-partner.png" alt="Cisco Gold Partner" class="cert-logo">
+                        </div>
+                        <div class="certifications-slider__item">
+                            <img src="assets/images/cisco-partner.png" alt="Cisco Master Collaboration" class="cert-logo">
+                        </div>
+                        <div class="certifications-slider__item">
+                            <img src="assets/images/cisco-partner.png" alt="Cisco Security Specialist" class="cert-logo">
+                        </div>
+                        <div class="certifications-slider__item">
+                            <img src="assets/images/cisco-partner.png" alt="ISO 27001" class="cert-logo">
+                        </div>
+                        <div class="certifications-slider__item">
+                            <img src="assets/images/cisco-partner.png" alt="ISO 20000" class="cert-logo">
+                        </div>
+                        <div class="certifications-slider__item">
+                            <img src="assets/images/cisco-partner.png" alt="ITIL Certified" class="cert-logo">
+                        </div>
+                        
+                    </div>
+                </div>
+                
+                <!-- Frase de cierre -->
+                <p class="certifications-block__quote">
+                    <strong>La certificación no es un distintivo, es una garantía de calidad en cada proyecto.</strong>
+                </p>
+                
+            </div>
+            
+            <!-- Separador visual -->
+            <div class="section-divider"></div>
+            
+            <!-- ========== PARTE 2: EXPERIENCIA Y RESPALDO ========== -->
+            <div class="experience-block">
+                
+                <!-- Header -->
+                <div class="experience-block__header">
+                    <h2 class="experience-block__title">
+                        Experiencia y 
+                        <span class="highlight">Respaldo</span>
+                    </h2>
+                    <p class="experience-block__description">
+                        A lo largo de nuestra trayectoria hemos participado en proyectos de 
+                        modernización, expansión y operación de infraestructura tecnológica 
+                        para organizaciones públicas y privadas, colaborando con fabricantes 
+                        líderes y cumpliendo con los más altos estándares de calidad.
+                    </p>
+                </div>
+                
+                <!-- Stats/Features -->
+                <div class="experience-block__stats">
+                    
+                    <div class="experience-stat">
+                        <div class="experience-stat__icon">
+                            <svg width="56" height="56" viewBox="0 0 56 56" fill="none">
+                                <!-- Trofeo/Award -->
+                                <path d="M18 12H38V22C38 28 33 32 28 32C23 32 18 28 18 22V12Z" stroke="currentColor" stroke-width="2.5"/>
+                                <path d="M28 32V38M22 44H34" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+                                <path d="M12 12H18V18C18 20 16 22 14 22C12 22 10 20 10 18C10 15 11 12 12 12Z" stroke="currentColor" stroke-width="2.5"/>
+                                <path d="M38 12H44C45 12 46 15 46 18C46 20 44 22 42 22C40 22 38 20 38 18V12Z" stroke="currentColor" stroke-width="2.5"/>
+                            </svg>
+                        </div>
+                        <div class="experience-stat__content">
+                            <span class="experience-stat__number">+35 años</span>
+                            <span class="experience-stat__label">de experiencia</span>
+                        </div>
+                    </div>
+                    
+                    <div class="experience-stat">
+                        <div class="experience-stat__icon">
+                            <svg width="56" height="56" viewBox="0 0 56 56" fill="none">
+                                <!-- Engranajes complejos -->
+                                <circle cx="24" cy="24" r="8" stroke="currentColor" stroke-width="2.5"/>
+                                <circle cx="38" cy="32" r="6" stroke="currentColor" stroke-width="2.5"/>
+                                <path d="M24 14V18M24 30V34M34 24H30M18 24H14" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                        <div class="experience-stat__content">
+                            <span class="experience-stat__number">Proyectos</span>
+                            <span class="experience-stat__label">de alta complejidad</span>
+                        </div>
+                    </div>
+                    
+                    <div class="experience-stat">
+                        <div class="experience-stat__icon">
+                            <svg width="56" height="56" viewBox="0 0 56 56" fill="none">
+                                <!-- Handshake/Alianzas -->
+                                <circle cx="20" cy="22" r="6" stroke="currentColor" stroke-width="2.5"/>
+                                <circle cx="36" cy="22" r="6" stroke="currentColor" stroke-width="2.5"/>
+                                <path d="M14 42C14 36 17 32 20 32C23 32 26 36 26 42" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+                                <path d="M30 42C30 36 33 32 36 32C39 32 42 36 42 42" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                        <div class="experience-stat__content">
+                            <span class="experience-stat__number">Alianzas estratégicas</span>
+                            <span class="experience-stat__label">con fabricantes líderes</span>
+                        </div>
+                    </div>
+                    
+                </div>
+                
+            </div>
+            
+            <!-- CTA Final (cyan) -->
+            <div class="certifications-experience__cta">
+                <a href="#contacto" class="btn-glow btn-glow--cyan">
+                    Conoce nuestro NOC
+                </a>
+            </div>
+            
+        </div>
+    </section>
+
+    <!-- PARTNERS - Alianzas Tecnológicas -->
+    <section class="section section--darker partners-section" id="partners">
+        <div class="section__container">
+            
+            <!-- Header Principal -->
+            <div class="partners-section__header">
+                <h2 class="partners-section__title">
+                    Nuestros 
+                    <span class="highlight">Partners</span>
+                </h2>
+                <p class="partners-section__subtitle">
+                    Alianzas tecnológicas para soluciones best-in-class
+                </p>
+                <p class="partners-section__description">
+                    Integramos tecnologías líderes para construir arquitecturas 
+                    robustas, seguras y operables.
+                </p>
+            </div>
+            
+            <!-- ========== CISCO - Partner Principal ========== -->
+            <div class="cisco-highlight">
+                
+                <div class="cisco-highlight__wrapper">
+                    
+                    <!-- Lado izquierdo: Logo grande de Cisco -->
+                    <div class="cisco-highlight__logo">
+                        <div class="cisco-logo-container">
+                            <!-- Logo Cisco grande con efecto glow -->
+                            <img src="assets/images/logoCisco.png" alt="Cisco" class="cisco-logo-main">
+                            <!-- Efecto de resplandor -->
+                            <div class="cisco-glow"></div>
+                        </div>
+                        <div class="cisco-badge">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                <path d="M10 2L12.5 7L18 8L14 12L15 18L10 15L5 18L6 12L2 8L7.5 7L10 2Z" fill="#00d4ff"/>
+                            </svg>
+                            <span>Partner Estratégico</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Lado derecho: Contenido -->
+                    <div class="cisco-highlight__content">
+                        <h3 class="cisco-highlight__title">Cisco</h3>
+                        <p class="cisco-highlight__text">
+                            Nuestra relación más profunda es con Cisco. Esta alianza habilita 
+                            capacidades transversales en <strong>seguridad, redes, data center 
+                            y colaboración</strong>, respaldadas por un ecosistema global.
+                        </p>
+                        
+                        <!-- Stats mini de Cisco -->
+                        <div class="cisco-stats">
+                            <div class="cisco-stat">
+                                <span class="cisco-stat__number">Gold</span>
+                                <span class="cisco-stat__label">Partner</span>
+                            </div>
+                            <div class="cisco-stat">
+                                <span class="cisco-stat__number">Master</span>
+                                <span class="cisco-stat__label">Collaboration</span>
+                            </div>
+                            <div class="cisco-stat">
+                                <span class="cisco-stat__number">+25</span>
+                                <span class="cisco-stat__label">Certificaciones</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                </div>
+                
+                <!-- Slider de logos Cisco -->
+                <div class="partners-slider partners-slider--cisco">
+                    <p class="partners-slider__label">Tecnologías Cisco que integramos:</p>
+                    <div class="partners-slider__track">
+                        
+                        <!-- Primera serie -->
+                        <div class="partners-slider__item">
+                            <img src="assets/images/cisco-tech.svg" alt="Cisco Meraki" class="partner-logo">
+                        </div>
+                        <div class="partners-slider__item">
+                            <img src="assets/images/cisco-tech.svg" alt="Cisco Webex" class="partner-logo">
+                        </div>
+                        <div class="partners-slider__item">
+                            <img src="assets/images/cisco-tech.svg" alt="Cisco Security" class="partner-logo">
+                        </div>
+                        <div class="partners-slider__item">
+                            <img src="assets/images/cisco-tech.svg" alt="Cisco Data Center" class="partner-logo">
+                        </div>
+                        <div class="partners-slider__item">
+                            <img src="assets/images/cisco-tech.svg" alt="Cisco Catalyst" class="partner-logo">
+                        </div>
+                        <div class="partners-slider__item">
+                            <img src="assets/images/cisco-tech.svg" alt="Cisco SD-WAN" class="partner-logo">
+                        </div>
+                        
+                        <!-- Duplicado para loop -->
+                        <div class="partners-slider__item">
+                            <img src="assets/images/cisco-tech.svg" alt="Cisco Meraki" class="partner-logo">
+                        </div>
+                        <div class="partners-slider__item">
+                            <img src="assets/images/cisco-tech.svg" alt="Cisco Webex" class="partner-logo">
+                        </div>
+                        <div class="partners-slider__item">
+                            <img src="assets/images/cisco-tech.svg" alt="Cisco Security" class="partner-logo">
+                        </div>
+                        <div class="partners-slider__item">
+                            <img src="assets/images/cisco-tech.svg" alt="Cisco Data Center" class="partner-logo">
+                        </div>
+                        <div class="partners-slider__item">
+                            <img src="assets/images/cisco-tech.svg" alt="Cisco Catalyst" class="partner-logo">
+                        </div>
+                        <div class="partners-slider__item">
+                            <img src="assets/images/cisco-tech.svg" alt="Cisco SD-WAN" class="partner-logo">
+                        </div>
+                        
+                    </div>
+                </div>
+                
+            </div>
+            
+            <!-- Separador -->
+            <div class="partners-divider"></div>
+            
+            <!-- ========== ECOSISTEMA COMPLEMENTARIO ========== -->
+            <div class="ecosystem-block">
+                
+                <h3 class="ecosystem-block__title">
+                    Ecosistema 
+                    <span class="highlight-cyan">complementario</span>
+                </h3>
+                
+                <!-- Slider de otros partners -->
+                <div class="partners-slider partners-slider--ecosystem">
+                    <div class="partners-slider__track">
+                        
+                        <!-- Primera serie -->
+                        <div class="partners-slider__item">
+                            <img src="assets/images/Nvidia-Logo.wine.svg" alt="NVIDIA" class="partner-logo">
+                        </div>
+                        <div class="partners-slider__item">
+                            <img src="assets/images/Nutanix-Logo.wine.svg" alt="Nutanix" class="partner-logo">
+                        </div>
+                        <div class="partners-slider__item">
+                            <img src="assets/images/Red_Hat-Logo.wine.svg" alt="Red Hat" class="partner-logo">
+                        </div>
+                        <div class="partners-slider__item">
+                            <img src="assets/images/splunk.svg" alt="Splunk" class="partner-logo">
+                        </div>
+                        <div class="partners-slider__item">
+                            <img src="assets/images/SolarWinds-Logo.wine.svg" alt="SolarWinds" class="partner-logo">
+                        </div>
+                        <div class="partners-slider__item">
+                            <img src="assets/images/ivanti-vector-logo-2022.svg" alt="Ivanti" class="partner-logo">
+                        </div>
+                        
+                        <!-- Duplicado para loop -->
+                        <div class="partners-slider__item">
+                            <img src="assets/images/nvidia-logo.svg" alt="NVIDIA" class="partner-logo">
+                        </div>
+                        <div class="partners-slider__item">
+                            <img src="assets/images/nutanix-logo.svg" alt="Nutanix" class="partner-logo">
+                        </div>
+                        <div class="partners-slider__item">
+                            <img src="assets/images/redhat-logo.svg" alt="Red Hat" class="partner-logo">
+                        </div>
+                        <div class="partners-slider__item">
+                            <img src="assets/images/splunk-logo.svg" alt="Splunk" class="partner-logo">
+                        </div>
+                        <div class="partners-slider__item">
+                            <img src="assets/images/solarwinds-logo.svg" alt="SolarWinds" class="partner-logo">
+                        </div>
+                        <div class="partners-slider__item">
+                            <img src="assets/images/ivanti-logo.svg" alt="Ivanti" class="partner-logo">
+                        </div>
+                        
+                    </div>
+                </div>
+                
+            </div>
+            
+        </div>
+    </section>
+
+    <!-- CTA FINAL + FAQs -->
+    <section class="cta-faq-section">
+        
+        <!-- ========== PARTE 1: CTA FINAL ========== -->
+        <div class="cta-final" id="cta-final">
+            <div class="section__container">
+                
+                <div class="cta-final__content">
+                    
+                    <!-- Badge/Logo Keep IT Simple -->
+                    <div class="cta-final__badge">
+                        <svg width="60" height="60" viewBox="0 0 60 60" fill="none">
+                            <!-- Círculo con letra E estilizada -->
+                            <circle cx="30" cy="30" r="28" stroke="currentColor" stroke-width="2"/>
+                            <circle cx="30" cy="30" r="18" fill="currentColor" opacity="0.2"/>
+                            <rect x="22" y="27" width="16" height="6" rx="3" fill="currentColor"/>
+                        </svg>
+                    </div>
+                    
+                    <!-- Título principal -->
+                    <h2 class="cta-final__title">
+                        Mantén tu operación segura.<br>
+                        Manténlo simple.
+                    </h2>
+                    
+                    <!-- Slogan destacado -->
+                    <p class="cta-final__slogan">Keep IT Simple</p>
+                    
+                    <!-- Descripción -->
+                    <p class="cta-final__description">
+                        Evaluamos tu entorno, definimos prioridades y construimos 
+                        una ruta clara de evolución tecnológica.
+                    </p>
+                    
+                    <!-- Botones CTA -->
+                    <div class="cta-final__buttons">
+                        <a href="#contacto" class="btn-glow btn-glow--cyan btn-glow--large">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor">
+                                <path d="M3 4C3 3.44772 3.44772 3 4 3H16C16.5523 3 17 3.44772 17 4V12C17 12.5523 16.5523 13 16 13H6L3 16V4Z"/>
+                            </svg>
+                            Habla con un Especialista
+                        </a>
+                        <a href="#servicios" class="btn-outline">
+                            Ver Servicios
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+                                <path d="M8 3L7 4L11 8L7 12L8 13L13 8L8 3Z"/>
+                            </svg>
+                        </a>
+                    </div>
+                    
+                </div>
+                
+            </div>
+        </div>
+        
+        <!-- ========== PARTE 2: FAQs ========== -->
+        <div class="faqs-section section section--light" id="faqs">
+            <div class="section__container">
+                
+                <!-- Header -->
+                <div class="faqs-section__header">
+                    <h2 class="faqs-section__title">
+                        Preguntas 
+                        <span class="highlight">Frecuentes</span>
+                    </h2>
+                    <p class="faqs-section__description">
+                        Todo lo que necesitas saber sobre Enter y nuestros servicios
+                    </p>
+                </div>
+                
+                <!-- Accordion de FAQs -->
+                <div class="faqs-accordion">
+                    
+                    <!-- FAQ 1 -->
+                    <div class="faq-item">
+                        <button class="faq-item__question" aria-expanded="false">
+                            <span class="faq-item__number">01</span>
+                            <span class="faq-item__text">¿Qué tipo de empresa es ENTER?</span>
+                            <svg class="faq-item__icon" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <path d="M12 5V19M5 12H19" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+                            </svg>
+                        </button>
+                        <div class="faq-item__answer">
+                            <div class="faq-item__answer-content">
+                                <p>
+                                    ENTER es una empresa de consultoría y servicios de TI que diseña, 
+                                    implementa y opera soluciones tecnológicas para organizaciones 
+                                    medianas y grandes, ayudándolas a simplificar su operación 
+                                    tecnológica y maximizar el valor de su inversión en TI.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- FAQ 2 -->
+                    <div class="faq-item">
+                        <button class="faq-item__question" aria-expanded="false">
+                            <span class="faq-item__number">02</span>
+                            <span class="faq-item__text">¿Qué servicios ofrece ENTER?</span>
+                            <svg class="faq-item__icon" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <path d="M12 5V19M5 12H19" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+                            </svg>
+                        </button>
+                        <div class="faq-item__answer">
+                            <div class="faq-item__answer-content">
+                                <p>ENTER cuenta con un portafolio integral que incluye:</p>
+                                <ul>
+                                    <li>Enterprise Networking</li>
+                                    <li>Colaboración y Comunicaciones Unificadas (Cisco Webex)</li>
+                                    <li>Ciberseguridad</li>
+                                    <li>Servicios Administrados y NOC 24/7</li>
+                                    <li>Servicios de adopción y optimización tecnológica</li>
+                                </ul>
+                                <p>Todo bajo un enfoque integrado y gestionado.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- FAQ 3 -->
+                    <div class="faq-item">
+                        <button class="faq-item__question" aria-expanded="false">
+                            <span class="faq-item__number">03</span>
+                            <span class="faq-item__text">¿Qué diferencia a ENTER de otros integradores de TI?</span>
+                            <svg class="faq-item__icon" width="24" height="24" fill="none">
+                                <path d="M12 5V19M5 12H19" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+                            </svg>
+                        </button>
+                        <div class="faq-item__answer">
+                            <div class="faq-item__answer-content">
+                                <p>
+                                    ENTER no solo implementa tecnología; acompaña a sus clientes 
+                                    durante todo el ciclo de vida de la solución. Nuestro enfoque 
+                                    proactivo, los servicios administrados, el monitoreo continuo 
+                                    y la adopción tecnológica garantizan continuidad operativa, 
+                                    resultados y crecimiento sostenible.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- FAQ 4 -->
+                    <div class="faq-item">
+                        <button class="faq-item__question" aria-expanded="false">
+                            <span class="faq-item__number">04</span>
+                            <span class="faq-item__text">¿ENTER trabaja solo con tecnología Cisco?</span>
+                            <svg class="faq-item__icon" width="24" height="24" fill="none">
+                                <path d="M12 5V19M5 12H19" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+                            </svg>
+                        </button>
+                        <div class="faq-item__answer">
+                            <div class="faq-item__answer-content">
+                                <p>
+                                    Cisco es uno de nuestros principales aliados estratégicos, 
+                                    especialmente en Networking, Colaboración y Seguridad. Sin embargo, 
+                                    ENTER diseña soluciones alineadas a las necesidades del cliente, 
+                                    integrando diferentes tecnologías cuando el caso de uso lo requiere.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- FAQ 5 -->
+                    <div class="faq-item">
+                        <button class="faq-item__question" aria-expanded="false">
+                            <span class="faq-item__number">05</span>
+                            <span class="faq-item__text">¿Qué tipo de empresas pueden trabajar con ENTER?</span>
+                            <svg class="faq-item__icon" width="24" height="24" fill="none">
+                                <path d="M12 5V19M5 12H19" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+                            </svg>
+                        </button>
+                        <div class="faq-item__answer">
+                            <div class="faq-item__answer-content">
+                                <p>
+                                    ENTER trabaja con empresas medianas y grandes, así como 
+                                    organizaciones con infraestructuras críticas que requieren 
+                                    alta disponibilidad, seguridad, soporte continuo y operación 24/7.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- FAQ 6 -->
+                    <div class="faq-item">
+                        <button class="faq-item__question" aria-expanded="false">
+                            <span class="faq-item__number">06</span>
+                            <span class="faq-item__text">¿ENTER ofrece soporte y monitoreo continuo?</span>
+                            <svg class="faq-item__icon" width="24" height="24" fill="none">
+                                <path d="M12 5V19M5 12H19" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+                            </svg>
+                        </button>
+                        <div class="faq-item__answer">
+                            <div class="faq-item__answer-content">
+                                <p>
+                                    Sí. ENTER cuenta con servicios administrados y un Centro de 
+                                    Operaciones (NOC) que brinda monitoreo proactivo 24/7, soporte 
+                                    especializado y visibilidad completa de la infraestructura, 
+                                    anticipándose a incidentes antes de que impacten la operación.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- FAQ 7 -->
+                    <div class="faq-item">
+                        <button class="faq-item__question" aria-expanded="false">
+                            <span class="faq-item__number">07</span>
+                            <span class="faq-item__text">¿Qué significa el propósito "Keep IT Simple"?</span>
+                            <svg class="faq-item__icon" width="24" height="24" fill="none">
+                                <path d="M12 5V19M5 12H19" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+                            </svg>
+                        </button>
+                        <div class="faq-item__answer">
+                            <div class="faq-item__answer-content">
+                                <p>
+                                    Keep IT Simple es el propósito estratégico de ENTER. Significa 
+                                    reducir la complejidad tecnológica, integrar soluciones, centralizar 
+                                    la operación y permitir que nuestros clientes se enfoquen en su 
+                                    negocio, mientras ENTER se encarga de la tecnología.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                </div>
+                
+                <!-- Footer de FAQs -->
+                <div class="faqs-section__footer">
+                    <p class="faqs-section__contact-text">
+                        ¿No encontraste lo que buscabas?
+                    </p>
+                    <a href="#contacto" class="btn-outline btn-outline--primary">
+                        Contacta a nuestro equipo
+                    </a>
+                </div>
+                
+            </div>
+        </div>
+        
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer" id="footer">
+        <div class="footer__main">
+            <div class="section__container">
+                
+                <div class="footer__grid">
+                    
+                    <!-- Columna 1: Logo y Descripción -->
+                    <div class="footer__column footer__column--brand">
+                        <a href="/" class="footer__logo">
+                            <img src="assets/images/ENTER_HORIZONTAL_BLANCO.png" alt="Enter - Keep it simple" width="140" height="35">
+                        </a>
+                        <p class="footer__tagline">Keep IT Simple</p>
+                        <p class="footer__description">
+                            35 años impulsando la transformación digital y protegiendo 
+                            los activos críticos de México.
+                        </p>
+                        
+                        <!-- Redes Sociales -->
+                        <div class="footer__social">
+                            <a href="https://linkedin.com/company/enter" target="_blank" rel="noopener" class="social-link" aria-label="LinkedIn">
+                                <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor">
+                                    <path d="M4.5 3C3.67 3 3 3.67 3 4.5V15.5C3 16.33 3.67 17 4.5 17H15.5C16.33 17 17 16.33 17 15.5V4.5C17 3.67 16.33 3 15.5 3H4.5ZM6.5 5C7.05 5 7.5 5.45 7.5 6C7.5 6.55 7.05 7 6.5 7C5.95 7 5.5 6.55 5.5 6C5.5 5.45 5.95 5 6.5 5ZM5.5 8H7.5V14.5H5.5V8ZM9 8H11V9C11.4 8.4 12.2 8 13 8C14.9 8 15.5 9.3 15.5 11V14.5H13.5V11.5C13.5 10.7 13.3 10 12.5 10C11.5 10 11 10.8 11 11.5V14.5H9V8Z"/>
+                                </svg>
+                            </a>
+                            <a href="https://facebook.com/enter" target="_blank" rel="noopener" class="social-link" aria-label="Facebook">
+                                <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor">
+                                    <path d="M10 3C6.13 3 3 6.13 3 10C3 13.42 5.42 16.27 8.66 16.9V12.25H7V10H8.66V8.36C8.66 6.72 9.76 5.72 11.25 5.72C11.98 5.72 12.75 5.85 12.75 5.85V7.47H11.9C11.06 7.47 10.78 8 10.78 8.54V10H12.67L12.36 12.25H10.78V16.9C14.02 16.27 16.44 13.42 16.44 10C16.44 6.13 13.31 3 9.44 3H10Z"/>
+                                </svg>
+                            </a>
+                            <a href="https://twitter.com/enter" target="_blank" rel="noopener" class="social-link" aria-label="Twitter">
+                                <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor">
+                                    <path d="M17.3 5.3C16.7 5.6 16 5.8 15.3 5.9C16 5.5 16.6 4.8 16.8 4C16.1 4.4 15.4 4.6 14.6 4.8C14 4.1 13.1 3.7 12.1 3.7C10.2 3.7 8.7 5.3 8.7 7.2C8.7 7.5 8.7 7.7 8.8 8C6.1 7.9 3.7 6.5 2.1 4.4C1.8 4.9 1.7 5.5 1.7 6.1C1.7 7.3 2.3 8.3 3.2 8.9C2.7 8.9 2.2 8.7 1.7 8.5V8.5C1.7 10.2 2.9 11.6 4.5 11.9C4.2 12 3.9 12 3.6 12C3.4 12 3.2 12 3 11.9C3.4 13.3 4.7 14.3 6.2 14.3C5 15.3 3.5 15.8 1.8 15.8C1.5 15.8 1.2 15.8 1 15.8C2.5 16.8 4.3 17.3 6.3 17.3C12.1 17.3 15.3 12.1 15.3 7.6V7.1C16 6.6 16.6 6 17.1 5.3H17.3Z"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <!-- Columna 2: Enlaces Rápidos -->
+                    <div class="footer__column">
+                        <h3 class="footer__column-title">Empresa</h3>
+                        <ul class="footer__links">
+                            <li><a href="#nosotros">Nosotros</a></li>
+                            <li><a href="#keep-it-simple">Keep IT Simple</a></li>
+                            <li><a href="#resultados">Resultados del Negocio</a></li>
+                            <li><a href="#certificaciones">Certificaciones</a></li>
+                            <li><a href="#partners">Partners</a></li>
+                            <li><a href="#faqs">Preguntas Frecuentes</a></li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Columna 3: Servicios -->
+                    <div class="footer__column">
+                        <h3 class="footer__column-title">Soluciones</h3>
+                        <ul class="footer__links">
+                            <li><a href="#seguridad">Seguridad Integral</a></li>
+                            <li><a href="#networking">Networking Empresarial</a></li>
+                            <li><a href="#datacenter">Data Center Moderno</a></li>
+                            <li><a href="#colaboracion">Colaboración Inteligente</a></li>
+                            <li><a href="#ia">Inteligencia Artificial</a></li>
+                            <li><a href="#noc">NOC 24/7</a></li>
+                            <li><a href="#managed-services">Servicios Administrados</a></li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Columna 4: Contacto -->
+                    <div class="footer__column">
+                        <h3 class="footer__column-title">Contacto</h3>
+                        
+                        <!-- México -->
+                        <div class="footer__contact-block">
+                            <h4 class="footer__contact-title">México (Corporativo)</h4>
+                            <address class="footer__address">
+                                Boulverd Manuel A Camacho 5<br>
+                                Torre A Piso 16<br>
+                                Naucalpan de Juárez, CP 53900
+                            </address>
+                        </div>
+                        
+                        <!-- Contacto General -->
+                        <div class="footer__contact-info">
+                            <a href="tel:+525530672750" class="footer__contact-link">
+                                <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+                                    <path d="M3 2C2.45 2 2 2.45 2 3V13C2 13.55 2.45 14 3 14H13C13.55 14 14 13.55 14 13V3C14 2.45 13.55 2 13 2H3ZM5 5H11V6H5V5ZM5 7H11V8H5V7ZM5 9H9V10H5V9Z"/>
+                                </svg>
+                                +52 55 3067 2750
+                            </a>
+                            <a href="mailto:contacto@entersoluciones.com" class="footer__contact-link">
+                                <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+                                    <path d="M2 3C1.45 3 1 3.45 1 4V12C1 12.55 1.45 13 2 13H14C14.55 13 15 12.55 15 12V4C15 3.45 14.55 3 14 3H2ZM2 5L8 8L14 5V12H2V5Z"/>
+                                </svg>
+                                contacto@entersoluciones.com
+                            </a>
+                        </div>
+                        
+                        <!-- Otras Oficinas -->
+                        <details class="footer__offices">
+                            <summary class="footer__offices-toggle">Otras oficinas</summary>
+                            <div class="footer__offices-content">
+                                
+                                <div class="footer__contact-block">
+                                    <h4 class="footer__contact-title">Colombia</h4>
+                                    <address class="footer__address">
+                                        Avenida 19 No. 118-30 of 308<br>
+                                        Edificio Centro de Negocios<br>
+                                        Bogotá, Colombia
+                                    </address>
+                                </div>
+                                
+                                <div class="footer__contact-block">
+                                    <h4 class="footer__contact-title">USA</h4>
+                                    <address class="footer__address">
+                                        4040 Broadway<br>
+                                        Suite 240-203<br>
+                                        San Antonio, TX 78209
+                                    </address>
+                                </div>
+                                
+                                <div class="footer__contact-block">
+                                    <h4 class="footer__contact-title">CEDIS</h4>
+                                    <address class="footer__address">
+                                        Reforma 543<br>
+                                        Azcapotzalco Centro<br>
+                                        Ciudad de México, CP 02000
+                                    </address>
+                                </div>
+                                
+                            </div>
+                        </details>
+                    </div>
+                    
+                </div>
+                
+            </div>
+        </div>
+        
+        <!-- Footer Bottom: Copyright y Legal -->
+        <div class="footer__bottom">
+            <div class="section__container">
+                <div class="footer__bottom-content">
+                    <p class="footer__copyright">
+                        © 2026 Enter Soluciones. Todos los derechos reservados.
+                    </p>
+                    <div class="footer__legal">
+                        <a href="/privacy">Aviso de Privacidad</a>
+                        <a href="/terms">Términos y Condiciones</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
